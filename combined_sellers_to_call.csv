@@ -1,0 +1,68 @@
+group,county,group_sale_date,buyer,seller,group_sale_price,total_assess_sale_year,price_diff,assessment_ratio,parcel_count
+1,Racine,07/25/2025,Microsoft Corporation,Espy Farms LLC,14266100,20800,14245300,685.8701923076923,1
+4,Racine,12/19/2023,Microsoft Corporation,"Creuziger Farms, Inc; Creuziger, David; Creuziger, Brenda",76000000,598400,75401600,127.00534759358288,5
+5,Racine,05/13/2024,Microsoft Corporation,"SRS Industrial LLC; Wangard Entity Manager LLC; Wangard Operations LLC; Wangard Partners LLC; Wangsard, Steward",8800000,82300,8717700,106.92588092345079,1
+6,Racine,07/24/2024,Microsoft Corporation,"Robert E. Funk Farms, Inc.; Funk, Vicki",2264000,3200,2260800,707.5,1
+7,Racine,07/24/2024,Microsoft Corporation,Bruce W & Vicki L Funk Trust,11776000,4100,11771900,2872.1951219512193,1
+8,Racine,07/18/2024,Microsoft Corporation,"Holmes, John",800000,174100,625900,4.595060310166571,2
+9,Racine,07/23/2024,Microsoft Corporation,"Audrey L Schaefer Family, LLC; Schaefer, Mark",12400000,22000,12378000,563.6363636363636,1
+10,Racine,07/24/2024,Microsoft Corporation,"Mears, Grace",6656666.66666667,248300,6408366.66666667,26.808967646663994,1
+11,Racine,08/13/2024,Microsoft Corporation,"Thomas A Hribar Sr Revocable Trust; Hribar, Thomas A Sr",12750000,407900,12342100,31.257661191468497,1
+12,Racine,08/14/2024,Microsoft Corporation,"Kolbow, Sandra; Sandra A Kolbow Revocable Trust",1875000,358400,1516600,5.231584821428571,1
+13,Racine,08/14/2024,Microsoft Corporation,"Rinke, Barbara; Rinke, Thomas",800000,272300,527700,2.937936099889827,1
+14,Racine,08/29/2024,Microsoft Corporation,"Nancy Rothering Trust; Kitelinger, Vicky",5727600,9200,5718400,622.5652173913044,1
+15,Racine,09/04/2024,Microsoft Corporation,"Smith, Ronald",900000,276800,623200,3.2514450867052025,1
+16,Racine,09/09/2024,Microsoft Corporation,"Leonard, Floyd; Leonard, Floyd Jr; Leonard; Julia",1500000,265000,1235000,5.660377358490566,1
+17,Racine,09/11/2024,Microsoft Corporation,"Bogardt, Randall; Bogarde, Louise",7339000,448000,6891000,16.381696428571427,1
+18,Racine,09/11/2024,Microsoft Corporation,"Borgardt, Randall; Borgardt, Louise; Louise A & Randall L Borgardt Revocable Trust",261000,216900,44100,1.2033195020746887,2
+19,Racine,09/06/2024,Microsoft Corporation,"Peter Zenner Family Farm, LLC; Zenner, Dan",43462600,60100,43402500,723.171381031614,4
+20,Racine,09/25/2024,Microsoft Corporation,"Zenner, Dave; Zenner, Gloria; Dave P & Gloria A Zenner Trust",14318600,204400,14114200,70.0518590998043,1
+21,Racine,09/04/2024,Microsoft Corporation,"Fox, Eva",725000,261100,463900,2.7767139027192647,1
+23,Racine,11/6/2025,Microsoft Corporation,"West Road Investments; Borzynski, Michael; Meiri, Stefanie",24056666.6666667,495600,23561066.6666667,48.540489642184625,2
+24,Racine,11/06/2025,Microsoft Corporation,"Espy Farms LLC; Dempsey, Anne",14266100,20800,14245300,685.8701923076923,1
+1,Ozaukee,01/26/2026,VDC Wisco Realty Investments,"Hanke, Darlene; Becker, Susan A; Becker, Daniel A; Lillibridge, Jean I",6375765,60800,6314965,104.86455592105263,1
+2,Ozaukee,01/21/2026,VDC Wisco Realty Investments,"Donajkowski, Kaitlyn; Donajkowski, Benjamin",2916905,687800,2229105,4.240920325676068,1
+3,Ozaukee,10/03/2025,VDC Wisco Realty Investments,Highland CBRF Housing,6500000,297500,6202500,21.84873949579832,1
+4,Ozaukee,09/04/2025,VDC Wisco Realty Investments,"Lapinski, Matthew",2000000,230100,1769900,8.69187309865276,1
+5,Ozaukee,09/04/2025,VDC Wisco Realty Investments,"Nowak, Ryan; Nowak, Karen",1750000,442700,1307300,3.9530155861757397,1
+6,Ozaukee,08/22/2025,VDC Wisco Realty Investments,"Rathgeber, William Eric; Rathgeber, Janet M",3168750,602300,2566450,5.261082517018098,1
+7,Ozaukee,08/22/2025,VDC Wisco Realty Investments,"Barnes, Jeremy; Barnes, Carrie C",3006250,569000,2437250,5.283391915641476,1
+8,Ozaukee,08/20/2025,VDC Wisco Realty Investments,"Smith, Curtiss Lee",894888,240600,654288,3.719401496259352,1
+9,Ozaukee,08/20/2025,VDC Wisco Realty Investments,RSKF Properties LCC,4000000,29000,3971000,137.93103448275863,1
+10,Ozaukee,08/20/2025,VDC Wisco Realty Investments,RSKF Properties LCC,2671308,21600,2649708,123.67166666666667,1
+11,Ozaukee,08/20/2025,VDC Wisco Realty Investments,"Felling, Richard G; Felling, Jane L",3000000,387000,2613000,7.751937984496124,1
+12,Ozaukee,08/20/2025,VDC Wisco Realty Investments,"Fellenz, Richard G; Fellenz, Jane L; Fellenz Family Revocable Living Trust",3500000,80000,3420000,43.75,1
+13,Ozaukee,08/20/2025,VDC Wisco Realty Investments,"Didier, Patricia L; Didier, Owen; Collins, Bridget",3000000,289700,2710300,10.355540214014498,1
+14,Ozaukee,08/19/2025,VDC Wisco Realty Investments,"Clausing, John G; Clausing, Alan G",8587000,20000,8567000,429.35,1
+15,Ozaukee,08/19/2025,VDC Wisco Realty Investments,"Bauzenberger, Richard; Richard H and",2822000,25600,2796400,110.234375,1
+16,Ozaukee,08/18/2025,VDC Wisco Realty Investments,"George and Deborah Roberts Family LLC; Roberts, George; Roberts, Deborah",3140600,6200,3134400,506.5483870967742,1
+18,Ozaukee,08/06/2025,VDC Wisco Realty Investments,"Schlenvogt, Bonnie L; Earl W Schlenvogt and Bonnie L Schlenvogt Family Trust",3441883,427200,3014683,8.05684222846442,1
+19,Ozaukee,07/21/2025,VDC Wisco Realty Investments,"Loose, Benjamin",2324359,369200,1955159,6.295663596966414,1
+20,Ozaukee,07/21/2025,VDC Wisco Realty Investments,"Leinstock, Joseph; Leinstock, Daniel",1625000,262100,1362900,6.199923693246852,1
+21,Ozaukee,07/21/2025,VDC Wisco Realty Investments,"Sharma, Sushila; Sushila Sharma Family Trust",2228108,1900,2226208,1172.6884210526316,1
+22,Ozaukee,07/14/2025,VDC Wisco Realty Investments,"Arendt, Duane L",700000,251900,448100,2.7788805081381502,1
+23,Ozaukee,07/14/2025,VDC Wisco Realty Investments,"Burmesch, Peter R; Burmesch, Ellen M; Peter R Burmesch and Ellen M Burmesch Living Trust",2125000,280500,1844500,7.575757575757576,1
+24,Ozaukee,07/14/2025,VDC Wisco Realty Investments,"Schlenvogt, Jennifer M; Rychtik, Jennifer M",1868750,392600,1476150,4.759933774834437,1
+25,Ozaukee,07/08/2025,VDC Wisco Realty Investments,"Memmel, McKabe J",1218750,239500,979250,5.088726513569937,1
+26,Ozaukee,07/08/2025,VDC Wisco Realty Investments,"Hunter, Sarah M",2811250,563200,2248050,4.991566051136363,1
+28,Ozaukee,07/07/2025,VDC Wisco Realty Investments,"Kornely, Amy M; Kornely, Travis J",2210000,511800,1698200,4.31809300508011,1
+29,Ozaukee,07/07/2025,VDC Wisco Realty Investments,"Schultz, Steven J; Viesselmann, Debra M",775000,297800,477200,2.602417730020148,1
+30,Ozaukee,07/07/2025,VDC Wisco Realty Investments,Welton Development LLC,299900,175500,124400,1.7088319088319088,1
+31,Ozaukee,07/07/2025,VDC Wisco Realty Investments,"Krauska, Paul",2624818,604500,2020318,4.342130686517783,1
+32,Ozaukee,07/03/2025,VDC Wisco Realty Investments,"Yankunas, David; Krauska, Pamela Jo",750000,220600,529400,3.399818676337262,1
+33,Ozaukee,07/03/2025,VDC Wisco Realty Investments,R&B Karrels Farms LLC,4351100,601000,3750100,7.239767054908486,3
+34,Ozaukee,07/03/2025,VDC Wisco Realty Investments,R&B Karrels Farms LLC,10172800,608000,9564800,16.731578947368423,3
+36,Ozaukee,07/03/2025,VDC Wisco Realty Investments,R&B Karrels Farms LLC,3500000,26800,3473200,130.59701492537314,1
+37,Ozaukee,07/03/2025,VDC Wisco Realty Investments,"Tyrrell, Gerald R; Tyrrell, Mary E",750000,303000,447000,2.4752475247524752,1
+38,Ozaukee,07/01/2025,VDC Wisco Realty Investments,"Karrels, Gerald L",520833,2600,518233,200.32038461538463,1
+39,Ozaukee,06/30/2025,VDC Wisco Realty Investments,"Sparr, Randy L; Sparr, Barbara L",750000,264300,485700,2.837684449489217,1
+40,Ozaukee,06/30/2025,VDC Wisco Realty Investments,"Flynn, Bethel J",1000000,352500,647500,2.8368794326241136,1
+41,Ozaukee,06/30/2025,VDC Wisco Realty Investments,"Brodersen-White, Jodi; White, Curran",1300000,294500,1005500,4.4142614601018675,1
+42,Ozaukee,06/30/2025,VDC Wisco Realty Investments,"Michel, James D; Michel, Susan M",1500000,485800,1014200,3.087690407575134,1
+43,Ozaukee,06/30/2025,VDC Wisco Realty Investments,"Schinker, Shirley M; David A Stinker Family Trust",972896,8400,964496,115.82095238095238,1
+44,Ozaukee,06/26/2025,VDC Wisco Realty Investments,"Kleckner, David J",1289484,11500,1277984,112.12904347826087,2
+45,Ozaukee,06/26/2025,VDC Wisco Realty Investments,"Arendt, Allan A; Arendt, Agnes R; Allan A Arendt and Agnes R Arendt Revocable Trust",859456,7500,851956,114.59413333333333,1
+46,Ozaukee,06/26/2025,VDC Wisco Realty Investments,"Gahan, Michael T",700000,259500,440500,2.697495183044316,1
+49,Ozaukee,06/25/2025,VDC Wisco Realty Investments,"Foote, Loren F",2037128,23400,2013728,87.05675213675214,2
+50,Ozaukee,06/25/2025,VDC Wisco Realty Investments,WAP LLC,421680,3900,417780,108.12307692307692,1
+51,Ozaukee,06/25/2025,VDC Wisco Realty Investments,Weiss LLC,3555720,28800,3526920,123.4625,3
